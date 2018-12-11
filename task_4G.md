@@ -1,1 +1,1 @@
-task 4G 
+![](file:///C:/Users/User/Desktop/task_4G.jpg)
